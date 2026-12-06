@@ -252,6 +252,30 @@ The assessment also highlighted the importance of secure authentication, proper 
 | Author | Henry Adebusola |
 | Year | 2026 |
 
+
+---
+
+---
+
+## 📄 Full Penetration Testing Report
+
+The complete technical report for the Networkwalks B084 Week 4 Web Application Penetration Testing practical is available below.
+
+The report provides detailed documentation of the assessment, including:
+
+- Project introduction, aim and objectives
+- Scope of assessment
+- Tools and technologies used
+- Reconnaissance and enumeration methodology
+- Username enumeration and SQL injection testing
+- PDF encryption inspection and password-cracking analysis
+- Security findings and risk analysis
+- Recommendations and conclusion
+
+**View the Full Report:**
+
+[📥 Web Application Penetration Testing Report (PDF)](report/Web-Penetration-Testing-Report.pdf)
+
 ---
 
 **Disclaimer:** This project was conducted strictly for educational purposes within the designated demonstration environment. No unauthorized systems were targeted.
